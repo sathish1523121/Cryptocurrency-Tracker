@@ -1,0 +1,20 @@
+/* Write your CSS code here */
+.list-container {
+  border: 2px solid #00e7ff;
+  border-radius: 8px;
+  padding: 20px;
+  width: 80%;
+  margin: auto;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.values-container {
+  display: flex;
+  gap: 40px;
+}

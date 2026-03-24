@@ -1,0 +1,23 @@
+/* Write your CSS here */
+.app-container {
+  background-color: #000000;
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+}
+
+.heading {
+  color: #00e7ff;
+  font-size: 32px;
+}
+
+.image {
+  width: 80%;
+  margin: 20px 0;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}

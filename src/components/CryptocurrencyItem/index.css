@@ -1,0 +1,22 @@
+/* Write your CSS code here */
+.item {
+  display: flex;
+  justify-content: space-between;
+  color: #ffffff;
+  margin: 10px 0;
+}
+
+.coin-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.coin-logo {
+  width: 30px;
+}
+
+.values {
+  display: flex;
+  gap: 40px;
+}
